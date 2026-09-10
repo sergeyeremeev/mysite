@@ -1,1 +1,850 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,shrink-to-fit=no"><meta name="theme-color" content="#222222"><link rel="manifest" href="/resume-site/manifest.json"><link rel="shortcut icon" href="/resume-site/favicon.ico?v=2"><title>Your Next Developer</title><link href="/resume-site/static/css/main.0d1b6ab2.css" rel="stylesheet"></head><body><noscript>You need to enable JavaScript to run this app.</noscript><div id="application-root"></div><script type="text/javascript" src="/resume-site/static/js/main.466b0a73.js"></script></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101114">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <title>Sergey Eremeev — Senior Full-stack Engineer</title>
+  <meta name="description" content="Senior full-stack engineer with 15+ years in software. TypeScript, React, Node.js and Python. Hands-on team leader, open to remote roles.">
+
+  <!-- Deployment URLs are managed by site.config.json and tools/prepare-site.mjs. -->
+  <link rel="canonical" href="https://sergeyeremeev.com/">
+
+  <!-- Social preview (LinkedIn, Slack, X, iMessage, ATS notes) -->
+  <meta property="og:type" content="profile">
+  <meta property="og:site_name" content="Sergey Eremeev">
+  <meta property="og:title" content="Sergey Eremeev — Senior Full-stack Engineer">
+  <meta property="og:description" content="15+ years in production software. TypeScript, React, Node.js, Python. Led engineering teams, shipped products from zero, coding agents in the daily workflow. Open to remote roles.">
+  <meta property="og:url" content="https://sergeyeremeev.com/">
+  <meta property="og:image" content="https://sergeyeremeev.com/assets/og-image.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Sergey Eremeev, senior full-stack engineer: TypeScript, React, Node.js, Python">
+  <meta property="profile:first_name" content="Sergey">
+  <meta property="profile:last_name" content="Eremeev">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Sergey Eremeev — Senior Full-stack Engineer">
+  <meta name="twitter:description" content="15+ years in production software. TypeScript, React, Node.js, Python. Led engineering teams, shipped products from zero. Open to remote roles.">
+  <meta name="twitter:image" content="https://sergeyeremeev.com/assets/og-image.png">
+  <meta name="twitter:image:alt" content="Sergey Eremeev, senior full-stack engineer: TypeScript, React, Node.js, Python">
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/manrope-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/dm-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+  <script src="enhancements.js" defer></script>
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "@id": "https://sergeyeremeev.com/#profile",
+  "name": "Sergey Eremeev — Senior Full-stack Engineer",
+  "url": "https://sergeyeremeev.com/",
+  "inLanguage": "en",
+  "mainEntity": {
+    "@type": "Person",
+    "@id": "https://sergeyeremeev.com/#sergey-eremeev",
+    "name": "Sergey Eremeev",
+    "jobTitle": "Senior Full-stack Engineer",
+    "description": "Senior full-stack engineer with 15+ years in production software: TypeScript, React, Node.js, Python. Former Head of Development with experience leading engineers and writing production code.",
+    "url": "https://sergeyeremeev.com/",
+    "image": "https://sergeyeremeev.com/assets/sergey.jpg",
+    "email": "mailto:13.eremeev.sv@gmail.com",
+    "sameAs": [
+      "https://www.linkedin.com/in/sergey-eremeev-831a44a6/",
+      "https://github.com/sergeyeremeev",
+      "https://www.toptal.com/developers/resume/sergey-eremeev"
+    ],
+    "address": {
+      "@type": "PostalAddress",
+      "addressCountry": "KG"
+    },
+    "knowsAbout": [
+      "TypeScript",
+      "React",
+      "Node.js",
+      "Python",
+      "Next.js",
+      "React Native",
+      "Vue",
+      "PostgreSQL",
+      "AWS",
+      "Django",
+      "AI-assisted software development"
+    ]
+  }
+}
+  </script>
+
+  <!-- Optional analytics: uncomment after creating a site in Plausible (or swap for your provider). -->
+  <!-- <script defer data-domain="sergeyeremeev.github.io" src="https://plausible.io/js/script.js"></script> -->
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" data-intro="down" style="--intro-delay:360ms">
+    <a class="monogram" href="#main" aria-label="Sergey Eremeev, back to top">se<span>.</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#work">Experience</a>
+      <a href="#portfolio">Projects</a>
+      <a href="#expertise">Expertise</a>
+      <a href="#about">How I work</a>
+    </nav>
+    <a class="header-contact" href="#contact">Let’s talk <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main id="main">
+
+    <!-- ============================================================ HERO -->
+    <section class="hero" aria-labelledby="name">
+      <div class="hero-backdrop" aria-hidden="true">
+        <svg class="development-network" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" focusable="false">
+          <defs>
+            <pattern id="development-grid" width="72" height="72" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1"/></pattern>
+          </defs>
+          <g class="network-base">
+          <rect class="network-grid" width="1440" height="900" fill="url(#development-grid)"/>
+          <g class="network-traces">
+            <path id="network-trace-a" pathLength="1" d="M-40 190H230L300 260H560L630 330H840L910 260H1100L1170 190H1480"/>
+            <path id="network-trace-b" pathLength="1" style="--trace-delay:120ms" d="M-40 490H150L220 420H430L500 490H740L810 560H1080L1150 490H1480"/>
+            <path id="network-trace-c" pathLength="1" style="--trace-delay:240ms" d="M170 930V760L260 670H520L590 600H820L890 670H1220L1290 600V-30"/>
+            <path pathLength="1" style="--trace-delay:180ms" d="M300 260V110H600M500 490V600M890 670V790H1120M1100 260V390H1330"/>
+          </g>
+          </g>
+          <g class="network-signals">
+            <path pathLength="1" d="M-40 190H230L300 260H560L630 330H840L910 260H1100L1170 190H1480"/>
+            <path pathLength="1" style="--trace-delay:180ms" d="M-40 490H150L220 420H430L500 490H740L810 560H1080L1150 490H1480"/>
+            <path pathLength="1" style="--trace-delay:320ms" d="M170 930V760L260 670H520L590 600H820L890 670H1220L1290 600V-30"/>
+          </g>
+          <g class="network-nodes">
+            <circle cx="300" cy="260" r="4" style="--node-delay:2.247s"/><circle cx="560" cy="260" r="3" style="--node-delay:4.281s"/>
+            <circle cx="840" cy="330" r="4" style="--node-delay:6.699s"/><circle cx="1100" cy="260" r="4" style="--node-delay:8.960s"/>
+            <circle cx="220" cy="420" r="3" style="--node-delay:1.801s"/><circle cx="500" cy="490" r="4" style="--node-delay:4.219s"/>
+            <circle cx="810" cy="560" r="3" style="--node-delay:6.871s"/><circle cx="1080" cy="560" r="4" style="--node-delay:8.984s"/>
+            <circle cx="260" cy="670" r="3" style="--node-delay:1.541s"/><circle cx="590" cy="600" r="4" style="--node-delay:3.789s"/>
+            <circle cx="890" cy="670" r="4" style="--node-delay:5.849s"/><circle cx="1290" cy="390" r="3" style="--node-delay:9.850s"/>
+          </g>
+        </svg>
+      </div>
+      <div class="wrap hero-inner">
+      <div class="hero-top" data-intro="down" style="--intro-delay:440ms">
+        <p class="eyebrow">Senior full-stack engineer · TypeScript · React · Node.js · Python</p>
+        <span class="edition">Résumé / 2026</span>
+      </div>
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <h1 id="name" data-intro="left" style="--intro-delay:500ms">Sergey<br>Eremeev<span>.</span></h1>
+          <p class="hero-statement" data-intro="left" style="--intro-delay:580ms">The engineer you hand <br>an unfamiliar codebase and a deadline.</p>
+          <p class="hero-description" data-intro="left" style="--intro-delay:640ms">15+ years of production software, from leading engineering teams as Head of Development to shipping a product solo. Hands-on across web, mobile, backend, and cloud, and accountable for it once it is live.</p>
+          <p class="availability" data-intro="up" style="--intro-delay:700ms"><span class="availability-dot" aria-hidden="true"></span>Open to remote roles</p>
+          <div class="hero-actions" data-intro="up" style="--intro-delay:780ms">
+            <a class="button primary" href="#work">Explore my experience <span aria-hidden="true">↓</span></a>
+            <a class="text-button" href="Sergey-Eremeev-Resume.pdf" download>Download résumé (PDF) <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="portrait-frame" data-intro="right" style="--intro-delay:600ms">
+            <img src="assets/sergey.jpg" alt="Sergey Eremeev" width="370" height="370" fetchpriority="high">
+            <div class="portrait-caption"><span>Engineer. Technical lead.<br>Product-minded builder.</span><span class="caption-mark" aria-hidden="true">SE—01</span></div>
+          </div>
+          <dl class="hero-stats" data-intro="up" style="--intro-delay:820ms">
+            <div><dt>15<span>+</span></dt><dd>years in production software</dd></div>
+              <div><dt>10<span>–</span>30</dt><dd>engineers on teams I led</dd></div>
+          </dl>
+        </div>
+      </div>
+      <div class="hero-footer" data-intro="up" style="--intro-delay:900ms">
+        <span>Web · Mobile · Backend · Cloud</span>
+        <span>Remote since 2011 · Contractor or employee</span>
+        <div class="hero-footer-actions">
+          <label class="background-motion-control" title="Pause or resume background animation">
+            <input class="background-motion-toggle" type="checkbox" aria-label="Pause background animation">
+            <span class="background-motion-icon" aria-hidden="true"></span>
+          </label>
+          <a href="#work" aria-label="Scroll to experience">Scroll to explore <span aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+      </div>
+    </section>
+
+    <div class="company-strip">
+      <div class="wrap">
+        <p>Experience across teams at</p>
+        <div class="company-names">
+          <span>Reddit</span><span>Socol</span><span>Share A Refund</span><span>Sensor Tower</span><span>Beautylish</span><span>returnpro</span><span>Toptal</span><span>Agency, Mai?</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ====================================================== EXPERIENCE -->
+    <section class="work section-light" id="work" aria-labelledby="work-title">
+      <div class="wrap">
+        <div class="section-heading">
+          <p class="eyebrow">01 / Selected experience</p>
+          <h2 id="work-title" data-reveal="up">The work behind<br>the skill set<span>.</span></h2>
+          <p data-reveal="side">Head of Development, senior full-stack engineer, and founder of My Caddie.</p>
+        </div>
+
+        <figure class="timeline" id="timeline" aria-labelledby="timeline-title">
+          <figcaption class="timeline-caption">
+            <span id="timeline-title">2011 to today. Select an engagement to read more.</span>
+            <span class="timeline-legend"><span><i class="tl-key tl-key-role" aria-hidden="true"></i>Employment or long engagement</span><span><i class="tl-key tl-key-contract" aria-hidden="true"></i>Contract via Toptal</span><span><i class="tl-key tl-key-current" aria-hidden="true"></i>Current</span></span>
+          </figcaption>
+          <div class="timeline-scroll"><svg class="timeline-svg" role="group" aria-label="Career timeline"></svg></div>
+          <!-- timeline-mobile:start -->
+          <ol class="timeline-mobile" aria-label="Career timeline, most recent first">
+            <li class="tl-mobile-current"><a href="#exp-caddie" data-timeline-link="exp-caddie"><strong>My Caddie</strong><span>2026 — present · Approximate</span></a></li>
+            <li class="tl-mobile-contract"><a href="#exp-fullyparsed" data-timeline-link="exp-fullyparsed"><strong>FullyParsed, Inc.</strong><span>26 Feb — 11 Mar 2023</span></a></li>
+            <li class="tl-mobile-role"><a href="#exp-sar" data-timeline-link="exp-sar"><strong>Share A Refund</strong><span>Dec 2022 — Aug 2026</span></a></li>
+            <li class="tl-mobile-contract"><a href="#exp-urban" data-timeline-link="exp-urban"><strong>Urban planning platform</strong><span>Feb — Jun 2022</span></a></li>
+            <li class="tl-mobile-contract"><a href="#exp-liist" data-timeline-link="exp-liist"><strong>Liist Inc</strong><span>Nov — Dec 2021</span></a></li>
+            <li class="tl-mobile-role"><a href="#exp-sensortower" data-timeline-link="exp-sensortower"><strong>Sensor Tower</strong><span>Mar 2021 — Feb 2022</span></a></li>
+            <li class="tl-mobile-contract"><a href="#exp-socol" data-timeline-link="exp-socol"><strong>Socol</strong><span>2021 — 2022 · Approximate</span></a></li>
+            <li class="tl-mobile-contract"><a href="#exp-reddit" data-timeline-link="exp-reddit"><strong>Reddit</strong><span>2020 — 2021 · Approximate</span></a></li>
+            <li class="tl-mobile-contract"><a href="#exp-sherpa" data-timeline-link="exp-sherpa"><strong>Sherpa Digital Media</strong><span>Oct 2019 — Feb 2020</span></a></li>
+            <li class="tl-mobile-contract"><a href="#exp-beautylish" data-timeline-link="exp-beautylish"><strong>Beautylish</strong><span>2019 · Approximate</span></a></li>
+            <li class="tl-mobile-role"><a href="#exp-agencymai" data-timeline-link="exp-agencymai"><strong>Agency, Mai?</strong><span>Mar 2018 — Jun 2019</span></a></li>
+            <li class="tl-mobile-role"><a href="#exp-recon" data-timeline-link="exp-recon"><strong>The Recon Group</strong><span>Aug 2014 — Mar 2018</span></a></li>
+            <li class="tl-mobile-independent"><a href="#exp-freelance" data-timeline-link="exp-freelance"><strong>Independent development</strong><span>Jul 2011 — Aug 2014</span></a></li>
+          </ol>
+          <!-- timeline-mobile:end -->
+          <p class="timeline-note">Year-only dates are approximate. Engagements may overlap.</p>
+        </figure>
+
+        <!-- Now: current product -->
+        <article class="caddie" id="exp-caddie" data-timeline data-label="My Caddie" data-start="2026" data-end="present" data-kind="current">
+          <div>
+            <p class="eyebrow"><span class="now-badge">Current</span> Independent product · 2026 — present</p>
+            <h3>My Caddie</h3>
+            <p class="caddie-role">Founder &amp; Lead Full-stack Developer</p>
+          </div>
+          <div>
+            <h4>A product built from zero and shipped to production solo.</h4>
+            <p>I own product definition, UX, architecture, security, testing, and cloud delivery. The live foundation covers onboarding, verification, secure sessions, and private dashboards for golf-club operations; booking and tournament workflows come next.</p>
+            <ul class="tags" aria-label="Technologies"><li>TypeScript / AdonisJS</li><li>Vue 3</li><li>PostgreSQL</li><li>Playwright · axe-core</li><li>Cloud architecture</li></ul>
+            <details class="entry-details" data-title="My Caddie" data-role="Founder &amp; Lead Full-stack Developer" data-date="2026 — present">
+              <summary aria-label="View details about My Caddie">View details <span aria-hidden="true">↗</span></summary>
+              <div class="entry-detail-content">
+                <section><h4>Context</h4><p>An independent SaaS product for golf-club operations. I own product definition, UX, architecture, implementation, security, testing, and cloud delivery. It is deployed to production, still in active development, and what gets built next is decided by early usage rather than by a spec.</p></section>
+                <section><h4>My work</h4>
+                  <ul class="detail-bullets">
+                    <li>Built the foundation with an AdonisJS/TypeScript API, service-oriented business logic, explicit validators, PostgreSQL/Lucid, and a responsive Vue 3/Vuetify frontend.</li>
+                    <li>Implemented registration, email and phone confirmation, password recovery, onboarding, persistent sessions, consent and re-consent, private dashboards, and transactional email/SMS integrations.</li>
+                    <li>Designed cloud delivery around an application load balancer, private compute, and managed PostgreSQL in Yandex Cloud.</li>
+                    <li>Established a security and quality baseline: rotating Secure HttpOnly sessions, rate limiting, lockouts, consent evidence, structured logging, automated tests, Playwright flows, and axe-core accessibility checks.</li>
+                    <li>Run several coding agents in parallel across investigation, implementation, test generation, and review; every change passes type checks, lint, tests, and my own inspection before it ships.</li>
+                  </ul>
+                </section>
+                <section class="detail-note"><h4>Product status</h4><p>The current product is a responsive web application in production with early usage. Booking and tournament workflows are designed but not yet shipped.</p></section>
+                <section><h4>Technologies &amp; focus</h4><ul class="tags"><li>TypeScript / AdonisJS</li><li>Vue 3 / Vuetify</li><li>PostgreSQL / Lucid</li><li>Yandex Cloud</li><li>Authentication</li><li>Playwright / axe-core</li><li>Claude Code / Codex</li></ul></section>
+              </div>
+            </details>
+          </div>
+        </article>
+
+        <div class="work-list">
+
+          <article class="work-item" id="exp-sar" data-timeline data-label="Share A Refund" data-start="2022-12" data-end="2026-08" data-kind="role">
+            <div class="work-index">01</div>
+            <div class="work-company">
+              <h3>Share A Refund</h3>
+              <p>Senior Full-stack Developer</p>
+              <span class="work-date">Dec 2022 — Aug 2026</span>
+            </div>
+            <div class="work-content">
+              <h4>Modernizing a business-critical platform.</h4>
+              <p>Owned delivery in a mature shipping-audit SaaS. Migrated Zend to Laminas and replaced service-locator patterns with explicit dependency injection. Maintained the UPS, FedEx, and DHL integrations and billing-sensitive data pipelines, and helped build Ask SARA, an AI assistant for the platform.</p>
+              <ul class="tags" aria-label="Technologies"><li>PHP / Laminas</li><li>JavaScript / Vue</li><li>SQL</li><li>AWS</li><li>AI assistant</li></ul>
+              <details class="entry-details" data-title="Share A Refund" data-role="Senior Full-stack Developer" data-date="Dec 2022 — Aug 2026">
+                <summary aria-label="View details about Share A Refund">View details <span aria-hidden="true">↗</span></summary>
+                <div class="entry-detail-content">
+                  <section><h4>Context</h4><p>A mature SaaS platform for parcel shipping audits, refunds, carrier agreement analysis, invoicing, and operational reporting, with a US-based team. My work covered architecture, integrations, data processing, and production reliability.</p></section>
+                  <section><h4>My work</h4>
+                    <ul class="detail-bullets">
+                      <li>Migrated the Zend backend to Laminas across controllers, services, models, APIs, reports, and background workers.</li>
+                      <li>Replaced service-locator and circular-dependency patterns with explicit dependency injection to improve modularity and testability.</li>
+                      <li>Built and maintained UPS, FedEx, and DHL integrations: shipment and invoice imports, rate and surcharge calculations, synchronization, duplicate detection, and financial reports.</li>
+                      <li>When a defect touched billing or carrier data, traced the root cause, added the test that would have exposed it at the earliest stage, and verified the surrounding workflows rather than stopping at the visible symptom.</li>
+                      <li>Helped build Ask SARA, an AI-powered assistant that let users search the platform and understand product data.</li>
+                    </ul>
+                  </section>
+                  <section><h4>Technologies &amp; focus</h4><ul class="tags"><li>PHP / Laminas</li><li>JavaScript / Vue</li><li>MySQL / PostgreSQL</li><li>Redis</li><li>Queues &amp; workers</li><li>AWS</li><li>AI assistant</li></ul></section>
+                </div>
+              </details>
+            </div>
+          </article>
+          <article class="work-item" id="exp-socol" data-timeline data-label="Socol" data-start="2021" data-end="2022" data-kind="contract">
+            <div class="work-index">02</div>
+            <div class="work-company">
+              <h3>Socol</h3>
+              <p>Head of Development</p>
+              <span class="work-date">2021 — 2022</span>
+            </div>
+            <div class="work-content">
+              <h4>Led a cross-platform engineering team and wrote production code.</h4>
+              <p>Led the engineers and wrote production code across the platform. Made the architecture decisions, reviewed code, and worked directly with the CEO on technical priorities and risks.</p>
+              <ul class="tags" aria-label="Technologies"><li>TypeScript</li><li>Node.js</li><li>React / Next.js</li><li>React Native</li><li>AWS · Terraform</li></ul>
+              <details class="entry-details" data-title="Socol" data-role="Head of Development · Full-stack &amp; mobile" data-date="2021 — 2022">
+                <summary aria-label="View details about Socol">View details <span aria-hidden="true">↗</span></summary>
+                <div class="entry-detail-content">
+                  <section><h4>Context</h4><p>A cross-platform product built from scratch: mobile apps, web, backend APIs, and cloud services. I led the engineering team, working on Singapore hours, and contributed directly to the code.</p></section>
+                  <section><h4>My work</h4>
+                    <ul class="detail-bullets">
+                      <li>Owned the platform APIs, SDKs, and TypeORM-backed data access, with Stripe, Twilio, and OAuth integrations for payments and authentication.</li>
+                      <li>Ran technical brainstorms, made the architecture decisions, reviewed code, and kept delivery moving, while writing production code and fixing implementation problems myself.</li>
+                      <li>Built across React Native mobile, React/Next.js web on Vercel, and Node.js services on AWS Lambda, S3, and Terraform, with GCP and Firestore where the product needed them.</li>
+                      <li>Reported progress, risks, and the business impact of technical problems directly to the CEO, and turned competing ideas into a scoped plan the team could build and operate.</li>
+                      <li>Contributed code upstream to StarkWare’s open-source tooling as part of the platform’s integration work.</li>
+                    </ul>
+                  </section>
+                  <section><h4>Technologies &amp; focus</h4><ul class="tags"><li>TypeScript</li><li>Node.js</li><li>React / Next.js</li><li>React Native</li><li>TypeORM</li><li>AWS Lambda / S3</li><li>Terraform</li><li>GCP / Firestore</li><li>Stripe / Twilio / OAuth</li></ul></section>
+                </div>
+              </details>
+            </div>
+          </article>
+          <article class="work-item" id="exp-reddit" data-timeline data-label="Reddit" data-start="2020" data-end="2021" data-kind="contract">
+            <div class="work-index">03</div>
+            <div class="work-company">
+              <h3>Reddit</h3>
+              <p>Senior Full-stack Developer · Consumer safety · via Toptal</p>
+              <span class="work-date">2020 — 2021</span>
+            </div>
+            <div class="work-content">
+              <h4>Reusable workflows for a community at very large scale.</h4>
+              <p>Built consumer-safety workflows in React and TypeScript over GraphQL, REST, Python, and Django, and designed a configuration-driven framework that let teams assemble complex workflows from structured JSON.</p>
+              <ul class="tags" aria-label="Technologies"><li>React</li><li>TypeScript</li><li>GraphQL</li><li>Python / Django</li></ul>
+              <details class="entry-details" data-title="Reddit" data-role="Senior Full-stack Developer · Consumer safety · via Toptal" data-date="2020 — 2021">
+                <summary aria-label="View details about Reddit">View details <span aria-hidden="true">↗</span></summary>
+                <div class="entry-detail-content">
+                  <section><h4>Context</h4><p>Consumer-safety functionality for one of the largest community platforms on the internet, delivered remotely as a contractor through Toptal. React interfaces with a Python/Django backend, at a scale where a broken screen could originate in any layer.</p></section>
+                  <section><h4>My work</h4>
+                    <ul class="detail-bullets">
+                      <li>Designed a configuration-driven framework that turned structured JSON into reusable React and TypeScript workflows wired directly to API behavior, so other teams could build complex flows without rebuilding the same patterns.</li>
+                      <li>Built and debugged consumer-safety workflows across React state, configuration data, GraphQL and REST requests, and the Python/Django backend, using browser DevTools to isolate which layer owned a failure.</li>
+                      <li>Worked asynchronously with a US-based team from a time zone most of a day away.</li>
+                    </ul>
+                  </section>
+                  <section><h4>Technologies &amp; focus</h4><ul class="tags"><li>React</li><li>TypeScript</li><li>GraphQL</li><li>REST</li><li>Python</li><li>Django</li><li>Consumer safety</li></ul></section>
+                </div>
+              </details>
+            </div>
+          </article>
+          <article class="work-item" id="exp-sensortower" data-timeline data-label="Sensor Tower" data-start="2021-03" data-end="2022-02" data-kind="role">
+            <div class="work-index">04</div>
+            <div class="work-company">
+              <h3>Sensor Tower</h3>
+              <p>Senior Full-stack Developer</p>
+              <span class="work-date">Mar 2021 — Feb 2022</span>
+            </div>
+            <div class="work-content">
+              <h4>Making complex data useful.</h4>
+              <p>Built API aggregation and summary endpoints, turned high-volume market datasets into responsive visualizations in D3, SVG, canvas, and Chart.js, and expanded automated coverage with Cucumber and Cypress.</p>
+              <ul class="tags" aria-label="Technologies"><li>Ruby on Rails</li><li>Backbone.js</li><li>D3 · Chart.js</li><li>Cypress</li></ul>
+              <details class="entry-details" data-title="Sensor Tower" data-role="Senior Full-stack Developer" data-date="Mar 2021 — Feb 2022">
+                <summary aria-label="View details about Sensor Tower">View details <span aria-hidden="true">↗</span></summary>
+                <div class="entry-detail-content">
+                  <section><h4>Context</h4><p>A data-intensive digital market intelligence platform. I worked across the Ruby on Rails backend and Backbone.js frontend, with an emphasis on useful reporting interfaces and automated validation.</p></section>
+                  <section><h4>My work</h4>
+                    <ul class="detail-bullets">
+                      <li>Built and extended API aggregation and summary endpoints that supplied structured datasets to reporting and visualization interfaces.</li>
+                      <li>Processed high-volume datasets into responsive, dynamically rendered visualizations in D3, SVG, canvas, and Chart.js, using requestAnimationFrame to keep animated updates smooth.</li>
+                      <li>Expanded functional coverage with Cucumber scenarios and visual/end-to-end validation with Cypress.</li>
+                    </ul>
+                  </section>
+                  <section><h4>Technologies &amp; focus</h4><ul class="tags"><li>Ruby on Rails</li><li>Backbone.js</li><li>D3</li><li>SVG / canvas</li><li>Chart.js</li><li>Cucumber</li><li>Cypress</li><li>Okta</li></ul></section>
+                </div>
+              </details>
+            </div>
+          </article>
+          <article class="work-item" id="exp-beautylish" data-timeline data-label="Beautylish" data-start="2019" data-end="2019" data-kind="contract">
+            <div class="work-index">05</div>
+            <div class="work-company">
+              <h3>Beautylish</h3>
+              <p>Full-stack engineer</p>
+              <span class="work-date">2019</span>
+            </div>
+            <div class="work-content">
+              <h4>Cart, checkout, and gift cards: code where a mistake costs money.</h4>
+              <p>Built cart, checkout, and gift-card flows across a React/Redux frontend and Python services on Flask and Django, with test-driven development in Jest and Cypress.</p>
+              <ul class="tags" aria-label="Technologies"><li>React / Redux</li><li>Python</li><li>Flask / Django</li><li>Jest / Cypress</li></ul>
+              <details class="entry-details" data-title="Beautylish" data-role="Full-stack engineer" data-date="2019">
+                <summary aria-label="View details about Beautylish">View details <span aria-hidden="true">↗</span></summary>
+                <div class="entry-detail-content">
+                  <section><h4>Context</h4><p>An online beauty retailer. The work sat on the revenue path, where a wrong total or a broken gift-card redemption costs money the same day.</p></section>
+                  <section><h4>My work</h4>
+                    <ul class="detail-bullets">
+                      <li>Built and maintained cart, checkout, and gift-card functionality across the React/Redux frontend and Python services using Flask and Django.</li>
+                    <li>Worked test-first, using Jest for unit and component tests and Cypress to protect key purchase flows against regressions.</li>
+                    </ul>
+                  </section>
+                  <section><h4>Technologies &amp; focus</h4><ul class="tags"><li>React / Redux</li><li>Python</li><li>Flask / Django</li><li>Jest</li><li>Cypress</li><li>TDD</li></ul></section>
+                </div>
+              </details>
+            </div>
+          </article>
+          <article class="work-item" id="exp-recon" data-timeline data-label="The Recon Group" data-start="2014-08" data-end="2018-03" data-kind="role">
+            <div class="work-index">06</div>
+            <div class="work-company">
+              <h3>The Recon Group <span class="former-name">later goTRG, now returnpro</span></h3>
+              <p>Frontend React Developer</p>
+              <span class="work-date">Aug 2014 — Mar 2018</span>
+            </div>
+            <div class="work-content">
+              <h4>React applications and large-scale commerce.</h4>
+              <p>Developed frontend applications and e-commerce interfaces over a multi-year engagement, including Hulq’s React leasing calculator and the Vipoutlet and DirectLiquidation stores. Worked closely with backend engineers on integrations, checkout, account areas, and responsive user flows.</p>
+              <ul class="tags" aria-label="Technologies"><li>React</li><li>JavaScript / SCSS</li><li>WordPress / WooCommerce</li><li>API integrations</li></ul>
+              <details class="entry-details" data-title="The Recon Group (goTRG / returnpro)" data-role="Frontend React Developer" data-date="Aug 2014 — Mar 2018">
+                <summary aria-label="View details about The Recon Group">View details <span aria-hidden="true">↗</span></summary>
+                <div class="entry-detail-content">
+                  <section><h4>Context</h4><p>A long-running engagement with The Recon Group, subsequently known as goTRG and now returnpro. I worked in a medium-sized development team on e-commerce, reverse-logistics interfaces, and customer-facing applications.</p></section>
+                  <section><h4>My work</h4><ul class="detail-bullets"><li>Built React interfaces for Hulq’s multi-step vehicle-leasing calculator, including API integrations, pricing comparisons, and saved calculations.</li><li>Developed checkout, customer account, and storefront interfaces for Vipoutlet, an online outlet store that helped the business secure a Walmart deal.</li><li>Contributed to ongoing frontend development on DirectLiquidation and worked across WordPress, WooCommerce, PHP, and SOAP integrations.</li><li>Translated designs into responsive interfaces, tested across browsers and devices, and coordinated with backend developers to prevent regressions.</li><li>Built HTML email templates, improved the build workflow with Grunt, Gulp, and Webpack, and took part in the team’s technology decisions.</li></ul></section>
+                  <section><h4>Technologies &amp; focus</h4><ul class="tags"><li>React</li><li>JavaScript / SCSS</li><li>WordPress / WooCommerce</li><li>PHP</li><li>REST / SOAP APIs</li><li>Grunt / Gulp / Webpack</li><li>MJML</li></ul></section>
+                </div>
+              </details>
+            </div>
+          </article>
+        </div>
+
+        <details class="earlier-work">
+          <summary><span>More experience: shorter engagements and earlier roles</span><span class="summary-icon" aria-hidden="true">+</span></summary>
+          <div class="disclosure"><div class="disclosure-inner">
+          <div class="earlier-grid">
+
+            <article id="exp-sherpa" data-timeline data-label="Sherpa Digital Media" data-start="2019-10" data-end="2020-02" data-kind="contract">
+              <h3>Sherpa Digital Media</h3>
+              <p class="earlier-meta">Full-stack Developer · Node.js / Vue.js · Oct 2019 — Feb 2020</p>
+              <p>Client-facing analytics dashboard and user permissions for an enterprise video-streaming platform.</p>
+              <details class="entry-details" data-title="Sherpa Digital Media" data-role="Full-stack Developer · Node.js / Vue.js" data-date="Oct 2019 — Feb 2020">
+                <summary aria-label="View details about Sherpa Digital Media">View details <span aria-hidden="true">↗</span></summary>
+                <div class="entry-detail-content">
+                  <section><h4>Context</h4><p>An enterprise video platform bringing live and on-demand streaming into a single system. Its product scope included managing and measuring video used with customers, partners, and employees.</p></section>
+                  <section><h4>Engagement focus</h4><ul class="detail-bullets"><li>Full-stack engagement focused on a client-facing analytics dashboard and user permissions.</li><li>Worked with the team across Node.js and Vue.js, bringing input to the dashboard and access-management work.</li></ul></section>
+                  <section><h4>Technologies &amp; focus</h4><ul class="tags"><li>Node.js</li><li>Vue.js</li><li>Analytics dashboards</li><li>User permissions</li></ul></section>
+                </div>
+              </details>
+            </article>
+
+            <article id="exp-urban" data-timeline data-label="Urban planning platform" data-start="2022-02" data-end="2022-06" data-kind="contract">
+              <h3>Urban planning platform</h3>
+              <p class="earlier-meta">Mapbox / Vector Tiles Specialist · Feb — Jun 2022</p>
+              <p>Specification and implementation of vector-tile editing and rendering for a decision-support platform, with user-defined map styling.</p>
+              <details class="entry-details" data-title="Urban planning platform" data-role="Mapbox / Vector Tiles Specialist" data-date="Feb — Jun 2022">
+                <summary aria-label="View details about Urban planning platform">View details <span aria-hidden="true">↗</span></summary>
+                <div class="entry-detail-content">
+                  <section><h4>Context</h4><p>A decision-support platform for urban planning. The engagement centered on how spatial data could be edited, rendered, and styled to support planning workflows.</p></section>
+                  <section><h4>Engagement focus</h4><ul class="detail-bullets"><li>Supported the team with application specification and implementation for vector-tile editing and rendering.</li><li>Worked on Mapbox map styling and spatial visualization, including user-defined styling modifications.</li></ul></section>
+                  <section><h4>Technologies &amp; focus</h4><ul class="tags"><li>Mapbox</li><li>Vector tiles</li><li>Map styling</li><li>Spatial visualization</li></ul></section>
+                </div>
+              </details>
+            </article>
+
+            <article id="exp-liist" data-timeline data-label="Liist Inc" data-start="2021-11" data-end="2021-12" data-kind="contract">
+              <h3>Liist Inc</h3>
+              <p class="earlier-meta">React Developer · Nov — Dec 2021</p>
+              <p>Mobile web experience for a travel app: saving and organizing places, creating lists, viewing shared lists, Figma implementation with custom UI animations.</p>
+              <details class="entry-details" data-title="Liist Inc" data-role="React Developer" data-date="Nov — Dec 2021">
+                <summary aria-label="View details about Liist Inc">View details <span aria-hidden="true">↗</span></summary>
+                <div class="entry-detail-content">
+                  <section><h4>Context</h4><p>A travel app for saving and organizing places. This engagement focused on the mobile web experience accompanying a new version of the product.</p></section>
+                  <section><h4>Engagement focus</h4><ul class="detail-bullets"><li>The frontend scope covered sign-in, creating lists, adding and organizing places, and viewing lists shared by other users.</li><li>Translated supplied Figma designs into React interfaces, with custom UI animations and mobile-screen layouts.</li><li>Worked alongside the backend developer to connect the interface to the provided backend functionality.</li></ul></section>
+                  <section><h4>Technologies &amp; focus</h4><ul class="tags"><li>React</li><li>JavaScript</li><li>HTML</li><li>SCSS / CSS</li><li>UI animations</li><li>Figma implementation</li></ul></section>
+                </div>
+              </details>
+            </article>
+
+            <article id="exp-fullyparsed" data-timeline data-label="FullyParsed, Inc." data-start="2023-02" data-end="2023-03" data-kind="contract">
+              <h3>FullyParsed, Inc.</h3>
+              <p class="earlier-meta">Senior Backend Developer · Consultant · Feb — Mar 2023</p>
+              <p>Focused Prisma consulting: backend tasks combined with pair programming and knowledge sharing on relational-data workflows.</p>
+              <details class="entry-details" data-title="FullyParsed, Inc." data-role="Senior Backend Developer · Consultant" data-date="26 Feb — 11 Mar 2023">
+                <summary aria-label="View details about FullyParsed, Inc.">View details <span aria-hidden="true">↗</span></summary>
+                <div class="entry-detail-content">
+                  <section><h4>Context</h4><p>A focused backend consulting engagement centered on Prisma. The format combined technical tasks with direct pair programming and knowledge sharing with the client.</p></section>
+                  <section><h4>Engagement focus</h4><ul class="detail-bullets"><li>Supported backend development work using Prisma and relational-data workflows.</li><li>Paired with the client to work through Prisma development patterns and explain the nuances of the implementation.</li></ul></section>
+                  <section><h4>Technologies &amp; focus</h4><ul class="tags"><li>Prisma</li><li>Backend development</li><li>Pair programming</li><li>Knowledge sharing</li></ul></section>
+                </div>
+              </details>
+            </article>
+
+
+            <article id="exp-agencymai" data-timeline data-label="Agency, Mai?" data-start="2018-03" data-end="2019-06" data-kind="role">
+              <h3>Agency, Mai?</h3>
+              <p class="earlier-meta">Lead Full-stack Developer · <span>Mar 2018 — Jun 2019</span></p>
+              <p>Custom WordPress sites, frameworks, and plugins. Worked closely with design on demanding frontend implementations, responsive layouts, and performance optimization.</p>
+              <details class="entry-details" data-title="Agency, Mai?" data-role="Lead Full-stack Developer" data-date="Mar 2018 — Jun 2019">
+                <summary aria-label="View details about Agency, Mai?">View details <span aria-hidden="true">↗</span></summary>
+                <div class="entry-detail-content">
+                  <section><h4>Context</h4><p>Custom WordPress projects with substantial frontend and backend development. My work included frameworks and plugins that let clients build and manage their websites.</p></section>
+                  <section><h4>My work</h4><ul class="detail-bullets"><li>Collaborated with design to find practical implementations for demanding frontend requirements.</li><li>Built responsive websites and applications, with attention to cross-browser behavior, performance, and animation quality.</li><li>Set up projects across shared and managed hosting environments, including adapting implementations to managed WordPress constraints.</li><li>Worked across frontend and backend code, automated build tasks with npm, Webpack, and Gulp, and tested changes for regressions.</li></ul></section>
+                  <section><h4>Technologies &amp; focus</h4><ul class="tags"><li>WordPress</li><li>Custom plugins</li><li>JavaScript / CSS</li><li>Responsive UI</li><li>Webpack / Gulp</li><li>Performance</li></ul></section>
+                  <a class="detail-external" href="https://agencymai.com/" target="_blank" rel="noopener">Visit Agency, Mai? <span aria-hidden="true">↗</span></a>
+                </div>
+              </details>
+            </article>
+
+            <article id="exp-freelance" data-timeline data-label="Independent development" data-start="2011-07" data-end="2014-08" data-kind="independent">
+              <h3>Independent development</h3>
+              <p class="earlier-meta">Freelance Frontend Developer · Jul 2011 — Aug 2014</p>
+              <p>Started as a freelance frontend developer in 2011, building websites and long-term client relationships before moving into broader product engineering.</p>
+              <details class="entry-details" data-title="Independent development" data-role="Freelance Frontend Developer" data-date="Jul 2011 — Aug 2014">
+                <summary aria-label="View details about Independent development">View details <span aria-hidden="true">↗</span></summary>
+                <div class="entry-detail-content">
+                <section><h4>Context</h4><p>Started my career through freelance frontend engagements on oDesk and Elance. Alongside development, I was responsible for managing client relationships and delivery.</p></section>
+                  <section><h4>My work</h4><ul class="detail-bullets"><li>Built websites against client requirements and developed long-term working relationships through communication and reliable delivery.</li><li>Managed scope, deadlines, and multiple projects, acting as my own project manager.</li><li>Continually expanded my frontend skills and portfolio while working independently.</li></ul></section>
+                  <section><h4>Technologies &amp; focus</h4><ul class="tags"><li>Frontend development</li><li>Client communication</li><li>Project planning</li><li>Independent delivery</li></ul></section>
+                </div>
+              </details>
+            </article>
+
+          </div>
+          </div></div>
+        </details>
+      </div>
+    </section>
+
+    <!-- ========================================================= ARCHIVE -->
+    <section class="portfolio section-light" id="portfolio" aria-labelledby="portfolio-title">
+      <div class="wrap">
+        <div class="section-heading">
+          <p class="eyebrow">02 / Portfolio</p>
+          <h2 id="portfolio-title" data-reveal="up">Selected earlier<br>projects<span>.</span></h2>
+          <p data-reveal="side">Offline-first apps, complex commerce, and visually demanding sites from earlier in my career, kept for the range they show. Recent work is in the experience section above.</p>
+        </div>
+        <div class="portfolio-grid">
+
+          <article class="portfolio-card portfolio-featured" data-reveal="up">
+            <div class="portfolio-brand vikingcalculator"><img class="portfolio-poster" src="assets/portfolio/vikingcalculator-poster.jpg" alt="" width="760" height="428" loading="lazy"><span class="portfolio-logo"><img src="assets/portfolio/vikingcalculator.png" alt="" width="541" height="67" loading="lazy"></span></div>
+            <div class="portfolio-copy">
+              <p class="project-type">Offline application</p>
+              <h3>VC Energy Savings Calculator</h3>
+              <p class="portfolio-summary">A Vue application for estimating refrigeration energy savings, designed to work offline in kiosk mode and synchronize data when connectivity returns.</p>
+              <ul class="tags"><li>Vue.js</li><li>PouchDB</li><li>Offline sync</li><li>Chart.js</li></ul>
+              <details class="entry-details" data-title="VC Energy Savings Calculator" data-role="Frontend Developer · Independent delivery" data-date="">
+                <summary aria-label="View details about VC Energy Savings Calculator">View project <span aria-hidden="true">↗</span></summary>
+                <div class="entry-detail-content">
+                  <section><h4>Project context</h4><p>An energy-savings calculator for cold-storage and refrigeration solutions. It could run as a standalone application or be embedded in a website, and supported offline use in a kiosk setting.</p></section>
+                  <section><h4>My contribution</h4><ul class="detail-bullets"><li>Built the frontend in Vue.js, vanilla JavaScript, and SCSS, combining complex energy-savings calculations with a guided interface.</li><li>Kept the application usable offline with PouchDB-backed local data, then synchronized that data once the internet connection was restored.</li><li>Presented results with Chart.js and implemented translation from CSV content based on a URL language parameter.</li><li>Integrated analytics and marketing/form services, including queuing offline analytics activity for delivery when the connection returned.</li></ul></section>
+                  <section><h4>Technologies &amp; focus</h4><ul class="tags"><li>Vue.js</li><li>PouchDB</li><li>Offline sync</li><li>Chart.js</li><li>JavaScript / SCSS</li></ul></section>
+                  <figure class="project-demo">
+                    <video controls playsinline preload="none" aria-label="Archived VC Energy Savings Calculator project walkthrough"><source data-src="assets/portfolio/vikingcalculator.mp4" type="video/mp4"><p>The project walkthrough is available as an <a href="assets/portfolio/vikingcalculator.mp4">MP4 video</a>.</p></video>
+                    <figcaption>Screen recording from the time of the project.</figcaption>
+                  </figure>
+                </div>
+              </details>
+            </div>
+          </article>
+
+        </div>
+
+        <details class="earlier-work archive-more">
+          <summary><span>Browse nine more archived projects</span><span class="summary-icon" aria-hidden="true">+</span></summary>
+          <div class="disclosure"><div class="disclosure-inner">
+          <div class="portfolio-grid archive-grid">
+
+            <article class="portfolio-card">
+              <div class="portfolio-brand hulqapp"><img class="portfolio-poster" src="assets/portfolio/hulqapp-poster.jpg" alt="" width="760" height="428" loading="lazy"><span class="portfolio-logo"><img src="assets/portfolio/hulqapp.svg" alt="" width="943" height="258" loading="lazy"></span></div>
+              <div class="portfolio-copy">
+                <p class="project-type">Vehicle leasing</p>
+                <h3>Hulq</h3>
+                <p class="portfolio-summary">A React leasing calculator that brings vehicle selection, pricing, trade-in details, and financing assumptions into one multi-step workflow.</p>
+                <ul class="tags"><li>React</li><li>API integrations</li><li>SCSS</li><li>Multi-step workflows</li></ul>
+              <details class="entry-details" data-title="Hulq" data-role="Frontend React Developer · Team project" data-date="">
+                  <summary aria-label="View details about Hulq">View project <span aria-hidden="true">↗</span></summary>
+                  <div class="entry-detail-content">
+                    <section><h4>Project context</h4><p>A car-leasing web application built around a complex pricing calculator. The interface brought together vehicle data, lease terms, and market comparisons to help users explore their options.</p></section>
+                    <section><h4>My contribution</h4><ul class="detail-bullets"><li>Built a multi-step React interface for selecting a vehicle and calculating lease terms from factors such as vehicle configuration, trade-in, credit score, and annual mileage.</li><li>Integrated multiple APIs for vehicle information, pricing calculations, and market comparisons.</li><li>Implemented the ability to save progress at any step, return through a link, and share a calculation.</li><li>Refined transitions, animations, and frontend performance across the calculator.</li></ul></section>
+                    <section><h4>Technologies &amp; focus</h4><ul class="tags"><li>React</li><li>API integrations</li><li>SCSS</li><li>Multi-step workflows</li></ul></section>
+                    <figure class="project-demo">
+                      <video controls playsinline preload="none" aria-label="Archived Hulq project walkthrough"><source data-src="assets/portfolio/hulqapp.mp4" type="video/mp4"><p>The project walkthrough is available as an <a href="assets/portfolio/hulqapp.mp4">MP4 video</a>.</p></video>
+                      <figcaption>Screen recording from the time of the project.</figcaption>
+                    </figure>
+                  </div>
+                </details>
+              </div>
+            </article>
+
+            <article class="portfolio-card">
+              <div class="portfolio-brand mpactdigital"><img class="portfolio-poster" src="assets/portfolio/mpactdigital-poster.jpg" alt="" width="760" height="428" loading="lazy"><span class="portfolio-logo"><img src="assets/portfolio/mpactdigital.png" alt="" width="235" height="285" loading="lazy"></span></div>
+              <div class="portfolio-copy">
+                <p class="project-type">Digital agency</p>
+                <h3>Mpact Digital</h3>
+                <p class="portfolio-summary">A digital agency website with custom full-page navigation, animated sections, and a card carousel, built with vanilla JavaScript and SCSS.</p>
+                <ul class="tags"><li>JavaScript</li><li>HTML / SCSS</li><li>CSS animations</li><li>Gulp</li></ul>
+                <details class="entry-details" data-title="Mpact Digital" data-role="Frontend Developer · Independent delivery" data-date="">
+                  <summary aria-label="View details about Mpact Digital">View project <span aria-hidden="true">↗</span></summary>
+                  <div class="entry-detail-content">
+                    <section><h4>Project context</h4><p>A single-page digital agency website designed around visual storytelling and animated interactions. I built the frontend independently, including its navigation and animation behavior.</p></section>
+                    <section><h4>My contribution</h4><ul class="detail-bullets"><li>Implemented full-page scrolling and section navigation with vanilla JavaScript, CSS transforms, and transitions.</li><li>Built a custom card carousel and interactions responding to scrolling, hovering, and clicks.</li><li>Optimized animation performance for mobile devices and organized the application using an object-oriented approach.</li></ul></section>
+                    <section><h4>Technologies &amp; focus</h4><ul class="tags"><li>JavaScript</li><li>HTML / SCSS</li><li>CSS animations</li><li>Gulp</li></ul></section>
+                    <figure class="project-demo">
+                      <video controls playsinline preload="none" aria-label="Archived Mpact Digital project walkthrough"><source data-src="assets/portfolio/mpactdigital.mp4" type="video/mp4"><p>The project walkthrough is available as an <a href="assets/portfolio/mpactdigital.mp4">MP4 video</a>.</p></video>
+                      <figcaption>Screen recording from the time of the project.</figcaption>
+                    </figure>
+                  </div>
+                </details>
+              </div>
+            </article>
+
+            <article class="portfolio-card">
+              <div class="portfolio-brand riverandwolf"><img class="portfolio-poster" src="assets/portfolio/riverandwolf-poster.jpg" alt="" width="760" height="428" loading="lazy"><span class="portfolio-logo"><img src="assets/portfolio/riverandwolf.svg" alt="" width="1110" height="713" loading="lazy"></span></div>
+              <div class="portfolio-copy">
+                <p class="project-type">Branding &amp; naming agency</p>
+                <h3>River and Wolf</h3>
+                <p class="portfolio-summary">A custom WordPress website for a branding and naming agency, with project galleries, page-specific color schemes, and carefully tuned transitions and loading behavior.</p>
+                <ul class="tags"><li>WordPress / PHP</li><li>JavaScript / SCSS</li><li>AJAX</li><li>Performance</li></ul>
+                <details class="entry-details" data-title="River and Wolf" data-role="Full-stack Developer · Independent delivery" data-date="">
+                  <summary aria-label="View details about River and Wolf">View project <span aria-hidden="true">↗</span></summary>
+                  <div class="entry-detail-content">
+                    <section><h4>Project context</h4><p>A website for a branding and naming agency, followed by ongoing development and support. The work combined a distinctive visual presentation with content management that the client could use independently.</p></section>
+                    <section><h4>My contribution</h4><ul class="detail-bullets"><li>Built a custom gallery system and page-specific color schemes for presenting the agency’s work.</li><li>Implemented AJAX blog filtering and post loading, lazy-loaded images, a sticky sidebar, and custom post-type management.</li><li>Refined page transitions and loading animations while optimizing frontend performance.</li><li>Made content and settings editable in WordPress without requiring the client to write code.</li></ul></section>
+                    <section><h4>Technologies &amp; focus</h4><ul class="tags"><li>WordPress / PHP</li><li>JavaScript / SCSS</li><li>AJAX</li><li>Performance</li></ul></section>
+                    <figure class="project-demo">
+                      <video controls playsinline preload="none" aria-label="Archived River and Wolf project walkthrough"><source data-src="assets/portfolio/riverandwolf.mp4" type="video/mp4"><p>The project walkthrough is available as an <a href="assets/portfolio/riverandwolf.mp4">MP4 video</a>.</p></video>
+                      <figcaption>Screen recording from the time of the project.</figcaption>
+                    </figure>
+                  </div>
+                </details>
+              </div>
+            </article>
+
+            <article class="portfolio-card">
+              <div class="portfolio-brand vipoutlet"><img class="portfolio-poster" src="assets/portfolio/vipoutlet-poster.jpg" alt="" width="760" height="428" loading="lazy"><span class="portfolio-logo"><img src="assets/portfolio/vipoutlet.png" alt="" width="418" height="57" loading="lazy"></span></div>
+              <div class="portfolio-copy">
+                <p class="project-type">Retail commerce</p>
+                <h3>Vipoutlet</h3>
+                <p class="portfolio-summary">An online outlet store built with WordPress and WooCommerce, including custom checkout and customer account flows. The project helped secure a deal with Walmart.</p>
+                <ul class="tags"><li>WordPress / WooCommerce</li><li>JavaScript / PHP</li><li>Checkout &amp; accounts</li><li>SCSS / Grunt</li></ul>
+                <details class="entry-details" data-title="Vipoutlet" data-role="Frontend Developer · Team project" data-date="">
+                  <summary aria-label="View details about Vipoutlet">View project <span aria-hidden="true">↗</span></summary>
+                  <div class="entry-detail-content">
+                    <section><h4>Project context</h4><p>A large online outlet store developed within the goTRG team. I contributed to ongoing frontend delivery on the WordPress/WooCommerce platform, which helped the business secure a deal with Walmart.</p></section>
+                    <section><h4>My contribution</h4><ul class="detail-bullets"><li>Implemented new designs and frontend features across the store using JavaScript, jQuery, SCSS, PHP, and WordPress.</li><li>Built a complex checkout page using object-oriented patterns and developed the customer account area.</li><li>Worked with backend engineers to catch visual and functional regressions as new features were introduced.</li><li>Used Foundation and Grunt to support consistent interfaces and a faster development workflow.</li></ul></section>
+                    <section><h4>Technologies &amp; focus</h4><ul class="tags"><li>WordPress / WooCommerce</li><li>JavaScript / PHP</li><li>Checkout &amp; accounts</li><li>SCSS / Grunt</li></ul></section>
+                    <figure class="project-demo">
+                      <video controls playsinline preload="none" aria-label="Archived Vipoutlet project walkthrough"><source data-src="assets/portfolio/vipoutlet.mp4" type="video/mp4"><p>The project walkthrough is available as an <a href="assets/portfolio/vipoutlet.mp4">MP4 video</a>.</p></video>
+                      <figcaption>Screen recording from the time of the project.</figcaption>
+                    </figure>
+                  </div>
+                </details>
+              </div>
+            </article>
+
+            <article class="portfolio-card">
+              <div class="portfolio-brand carsoncorporation"><img class="portfolio-poster" src="assets/portfolio/carsoncorporation-poster.jpg" alt="" width="760" height="428" loading="lazy"><span class="portfolio-logo"><img src="assets/portfolio/carsoncorporation.png" alt="" width="500" height="424" loading="lazy"></span></div>
+              <div class="portfolio-copy">
+                <p class="project-type">Construction marketing</p>
+                <h3>Carson Corporation</h3>
+                <p class="portfolio-summary">A WordPress marketing website for a construction company, combining large project imagery, video, and custom content blocks with clear information for prospective clients.</p>
+                <ul class="tags"><li>WordPress / PHP</li><li>JavaScript / SCSS</li><li>Video APIs</li><li>AJAX / History API</li></ul>
+                <details class="entry-details" data-title="Carson Corporation" data-role="Full-stack Developer · Independent delivery" data-date="">
+                  <summary aria-label="View details about Carson Corporation">View project <span aria-hidden="true">↗</span></summary>
+                  <div class="entry-detail-content">
+                    <section><h4>Project context</h4><p>A construction-company website built to present its services and work clearly. The design used large images, varied content sections, and video while keeping navigation and content management straightforward.</p></section>
+                    <section><h4>My contribution</h4><ul class="detail-bullets"><li>Developed custom WordPress content blocks to present services and project imagery without repetitive page layouts.</li><li>Integrated video through a video API and adapted the presentation to the site’s design.</li><li>Built blog filtering and pagination with AJAX and browser-history support.</li><li>Made the site’s content and settings editable for the client without code changes.</li></ul></section>
+                    <section><h4>Technologies &amp; focus</h4><ul class="tags"><li>WordPress / PHP</li><li>JavaScript / SCSS</li><li>Video APIs</li><li>AJAX / History API</li></ul></section>
+                    <figure class="project-demo">
+                      <video controls playsinline preload="none" aria-label="Archived Carson Corporation project walkthrough"><source data-src="assets/portfolio/carsoncorporation.mp4" type="video/mp4"><p>The project walkthrough is available as an <a href="assets/portfolio/carsoncorporation.mp4">MP4 video</a>.</p></video>
+                      <figcaption>Screen recording from the time of the project.</figcaption>
+                    </figure>
+                  </div>
+                </details>
+              </div>
+            </article>
+
+
+            <article class="portfolio-card">
+              <div class="portfolio-brand autoauctionmall"><img class="portfolio-poster" src="assets/portfolio/autoauctionmall-poster.jpg" alt="" width="760" height="428" loading="lazy"><span class="portfolio-logo"><img src="assets/portfolio/autoauctionmall.png" alt="" width="262" height="262" loading="lazy"></span></div>
+              <div class="portfolio-copy">
+                <p class="project-type">Vehicle auctions</p>
+                <h3>AutoAuctionMall</h3>
+                <p class="portfolio-summary">A used-car auction marketplace built on Meteor.js, connecting buyers with major vehicle auction houses across North America.</p>
+                <ul class="tags"><li>Meteor.js</li><li>JavaScript</li><li>SCSS</li><li>Foundation</li></ul>
+                <details class="entry-details" data-title="AutoAuctionMall" data-role="Frontend Developer · Team project" data-date="">
+                  <summary aria-label="View details about AutoAuctionMall">View project <span aria-hidden="true">↗</span></summary>
+                  <div class="entry-detail-content">
+                    <section><h4>Project context</h4><p>A large vehicle-auction marketplace for used cars. I worked as part of the team on the frontend of the Meteor.js application.</p></section>
+                    <section><h4>My contribution</h4><ul class="detail-bullets"><li>Created components and widgets for the auction website, working within the Meteor.js application.</li><li>Implemented new pages with Foundation and reorganized legacy CSS into a more maintainable structure.</li><li>Used CSS animations and transitions to refine the interface, while testing and fixing visual and functional issues across existing and new features.</li></ul></section>
+                    <section><h4>Technologies &amp; focus</h4><ul class="tags"><li>Meteor.js</li><li>JavaScript</li><li>SCSS</li><li>Foundation</li><li>UI components</li></ul></section>
+                    <figure class="project-demo">
+                      <video controls playsinline preload="none" aria-label="Archived AutoAuctionMall project walkthrough"><source data-src="assets/portfolio/autoauctionmall.mp4" type="video/mp4"><p>The project walkthrough is available as an <a href="assets/portfolio/autoauctionmall.mp4">MP4 video</a>.</p></video>
+                      <figcaption>Screen recording from the time of the project.</figcaption>
+                    </figure>
+                  </div>
+                </details>
+              </div>
+            </article>
+
+            <article class="portfolio-card">
+              <div class="portfolio-brand directliquidation"><img class="portfolio-poster" src="assets/portfolio/directliquidation-poster.jpg" alt="" width="760" height="428" loading="lazy"><span class="portfolio-logo"><img src="assets/portfolio/directliquidation.png" alt="" width="372" height="109" loading="lazy"></span></div>
+              <div class="portfolio-copy">
+                <p class="project-type">Wholesale commerce</p>
+                <h3>DirectLiquidation</h3>
+                <p class="portfolio-summary">A complex wholesale e-commerce platform, including merchandise from Walmart, with ongoing frontend development across a large retail catalog.</p>
+                <ul class="tags"><li>WordPress / WooCommerce</li><li>PHP</li><li>JavaScript / jQuery</li><li>SCSS</li></ul>
+              <details class="entry-details" data-title="DirectLiquidation" data-role="Frontend Developer · Team project" data-date="">
+                  <summary aria-label="View details about DirectLiquidation">View project <span aria-hidden="true">↗</span></summary>
+                  <div class="entry-detail-content">
+                    <section><h4>Project context</h4><p>A wholesale marketplace serving business buyers, including products from major retailers such as Walmart. My role focused on continuous frontend development and coordination with the backend team.</p></section>
+                    <section><h4>My contribution</h4><ul class="detail-bullets"><li>Implemented new designs and features across the WordPress/WooCommerce platform, working with HTML, PHP, JavaScript, jQuery, and SCSS.</li><li>Checked that backend changes and newly developed features did not introduce visual or functional regressions.</li><li>Reorganized legacy CSS, implemented new pages using Foundation, and set up Grunt tasks to improve the development workflow.</li><li>Reviewed the website for bugs and opportunities to improve the design and user experience.</li></ul></section>
+                    <section><h4>Technologies &amp; focus</h4><ul class="tags"><li>WordPress / WooCommerce</li><li>PHP</li><li>JavaScript / jQuery</li><li>SCSS</li><li>Foundation / Grunt</li></ul></section>
+                    <figure class="project-demo">
+                      <video controls playsinline preload="none" aria-label="Archived DirectLiquidation project walkthrough"><source data-src="assets/portfolio/directliquidation.mp4" type="video/mp4"><p>The project walkthrough is available as an <a href="assets/portfolio/directliquidation.mp4">MP4 video</a>.</p></video>
+                      <figcaption>Screen recording from the time of the project.</figcaption>
+                    </figure>
+                  </div>
+                </details>
+              </div>
+            </article>
+
+            <article class="portfolio-card">
+              <div class="portfolio-brand educatedbody"><img class="portfolio-poster" src="assets/portfolio/educatedbody-poster.jpg" alt="" width="760" height="428" loading="lazy"><span class="portfolio-logo"><img src="assets/portfolio/educatedbody.svg" alt="" width="253" height="252" loading="lazy"></span></div>
+              <div class="portfolio-copy">
+                <p class="project-type">Design &amp; performance</p>
+                <h3>Educated Body</h3>
+                <p class="portfolio-summary">A visually rich presentation website for the gym and spa sector, with custom galleries, coordinated sliders, and extensive frontend performance work.</p>
+                <ul class="tags"><li>WordPress / PHP</li><li>JavaScript / SCSS</li><li>AJAX / History API</li><li>Lazy loading</li></ul>
+                <details class="entry-details" data-title="Educated Body" data-role="Full-stack Developer · Independent delivery" data-date="">
+                  <summary aria-label="View details about Educated Body">View project <span aria-hidden="true">↗</span></summary>
+                  <div class="entry-detail-content">
+                    <section><h4>Project context</h4><p>A design-led WordPress website for a business in the gym and spa sector. The challenge was to retain the richness of the visual design while delivering responsive layouts, smooth interactions, and strong performance.</p></section>
+                    <section><h4>My contribution</h4><ul class="detail-bullets"><li>Combined lazy loading with carefully coordinated reveal and scroll animations to keep visual interactions smooth.</li><li>Built custom gallery workflows with AJAX transitions, browser-history support, and sidebars that adapted to different screen sizes.</li><li>Customized sliders and pagination, including linked sliders for the team area.</li><li>Adapted complex visual sections for mobile screens and optimized the frontend to keep performance and PageSpeed scores high.</li><li>Made content and settings editable through WordPress without requiring the client to write code.</li></ul></section>
+                    <section><h4>Technologies &amp; focus</h4><ul class="tags"><li>WordPress / PHP</li><li>JavaScript / SCSS</li><li>AJAX / History API</li><li>Lazy loading</li><li>Performance</li></ul></section>
+                    <figure class="project-demo">
+                      <video controls playsinline preload="none" aria-label="Archived Educated Body project walkthrough"><source data-src="assets/portfolio/educatedbody.mp4" type="video/mp4"><p>The project walkthrough is available as an <a href="assets/portfolio/educatedbody.mp4">MP4 video</a>.</p></video>
+                      <figcaption>Screen recording from the time of the project.</figcaption>
+                    </figure>
+                  </div>
+                </details>
+              </div>
+            </article>
+
+            <article class="portfolio-card">
+              <div class="portfolio-brand automatedinsights"><img class="portfolio-poster" src="assets/portfolio/automatedinsights-poster.jpg" alt="" width="760" height="428" loading="lazy"><span class="portfolio-logo"><img src="assets/portfolio/automatedinsights.png" alt="" width="515" height="157" loading="lazy"></span></div>
+              <div class="portfolio-copy">
+                <p class="project-type">Interactive presentation</p>
+                <h3>Automated Insights</h3>
+                <p class="portfolio-summary">A presentation website for a language-from-data platform, combining video, interactive visual elements, and a custom content system with performance optimization.</p>
+                <ul class="tags"><li>WordPress / PHP</li><li>JavaScript / SCSS</li><li>Video APIs</li><li>AJAX filtering</li></ul>
+                <details class="entry-details" data-title="Automated Insights" data-role="Full-stack Developer · Independent delivery" data-date="">
+                  <summary aria-label="View details about Automated Insights">View project <span aria-hidden="true">↗</span></summary>
+                  <div class="entry-detail-content">
+                    <section><h4>Project context</h4><p>A presentation website for a platform that generates written narratives from data. The site combined video, interactive visual elements, and a custom content system.</p></section>
+                    <section><h4>My contribution</h4><ul class="detail-bullets"><li>Implemented video-driven and interactive presentation sections, including integration with video APIs.</li><li>Built AJAX-based content filtering and a custom content system so the client could manage pages without code.</li><li>Optimized the frontend for performance across the interactive sections.</li></ul></section>
+                    <section><h4>Technologies &amp; focus</h4><ul class="tags"><li>WordPress / PHP</li><li>JavaScript / SCSS</li><li>Video APIs</li><li>AJAX filtering</li><li>Performance</li></ul></section>
+                    <figure class="project-demo">
+                      <video controls playsinline preload="none" aria-label="Archived Automated Insights project walkthrough"><source data-src="assets/portfolio/automatedinsights.mp4" type="video/mp4"><p>The project walkthrough is available as an <a href="assets/portfolio/automatedinsights.mp4">MP4 video</a>.</p></video>
+                      <figcaption>Screen recording from the time of the project.</figcaption>
+                    </figure>
+                  </div>
+                </details>
+              </div>
+            </article>
+
+          </div>
+          </div></div>
+        </details>
+      </div>
+    </section>
+
+    <!-- ======================================================= EXPERTISE -->
+    <section class="expertise wrap" id="expertise" aria-labelledby="expertise-title">
+      <div class="section-heading">
+        <p class="eyebrow">03 / Technical range</p>
+        <h2 id="expertise-title" data-reveal="up">One engineer.<br>The whole stack<span>.</span></h2>
+        <p data-reveal="side">Depth in TypeScript, React, Node.js, and Python. Enough range to connect the pieces and take responsibility for the result.</p>
+      </div>
+      <div class="expertise-grid">
+        <article data-reveal="up" style="--reveal-delay:0ms">
+          <span class="expertise-symbol" aria-hidden="true">01 —</span>
+          <h3>Web &amp; mobile</h3>
+          <p>Interfaces that make complex workflows feel simple and stay fast.</p>
+          <ul><li>TypeScript &amp; JavaScript</li><li>React &amp; Next.js</li><li>React Native</li><li>Vue 3</li><li>SVG, canvas &amp; D3</li><li>Responsive UI &amp; accessibility</li><li>Mapbox &amp; spatial visualization</li></ul>
+        </article>
+        <article data-reveal="up" style="--reveal-delay:70ms">
+          <span class="expertise-symbol" aria-hidden="true">02 —</span>
+          <h3>Backend &amp; data</h3>
+          <p>Clear boundaries, dependable integrations, and careful data handling.</p>
+          <ul><li>Node.js · AdonisJS</li><li>Python · Django · Flask</li><li>PostgreSQL · MySQL · Redis</li><li>GraphQL &amp; REST API design</li><li>Prisma · TypeORM · Lucid</li><li>PHP / Laminas · Ruby on Rails</li><li>Queues, background workers &amp; pipelines</li></ul>
+        </article>
+        <article data-reveal="up" style="--reveal-delay:140ms">
+          <span class="expertise-symbol" aria-hidden="true">03 —</span>
+          <h3>Cloud, quality &amp; AI tooling</h3>
+          <p>Architecture and delivery practices that hold up in production.</p>
+          <ul><li>AWS: Lambda, SQS/SNS, S3, CloudFront</li><li>Terraform &amp; serverless architecture</li><li>GCP · Yandex Cloud · Vercel</li><li>Playwright · Cypress · Jest · Cucumber</li><li>axe-core &amp; accessibility checks</li><li>Authentication &amp; access control</li><li>Claude Code &amp; Codex, daily</li></ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- ====================================================== HOW I WORK -->
+    <section class="about section-light" id="about" aria-labelledby="about-title">
+      <div class="wrap about-grid">
+        <div>
+          <p class="eyebrow">04 / How I work</p>
+          <h2 id="about-title" data-reveal="side">Find what matters.<br>Ship a version.<br><span class="reveal-typed">Improve it.</span></h2>
+        </div>
+        <div class="about-copy">
+          <p class="large-copy">I’m at my best when the work needs someone who can see the whole system and still care about the details.</p>
+          <p>For more than 15 years, I’ve worked across product teams, established platforms, and independent projects. Much of that work has been remote: collaborating with teams in the US and leading engineers in Singapore and India. I find my way through unfamiliar codebases quickly, shape the architecture, and follow through on implementation.</p>
+          <p>I bring technical decisions back to the product: what the team needs, what the user experiences, and what it will take to operate and maintain the result.</p>
+
+          <div class="ai-workflow">
+            <h3>AI-assisted development with engineering judgment.</h3>
+            <p>I use Claude Code and Codex to investigate codebases, explore designs, implement bounded changes, and review work. I stay responsible for the result: type checks, lint, automated tests, accessibility tooling, and my own review decide what ships.</p>
+            <div class="checks" data-state="idle" aria-label="How a change is verified before it ships">
+              <ol class="checks-row" aria-hidden="true">
+                <li class="check" data-check="types">Types</li>
+                <li class="check" data-check="lint">Lint</li>
+                <li class="check" data-check="tests">Tests</li>
+                <li class="check" data-check="e2e">Playwright</li>
+                <li class="check" data-check="a11y">a11y</li>
+                <li class="check" data-check="review">My review</li>
+              </ol>
+              <p class="checks-status"><span class="checks-change">Agent proposes a change</span><span class="checks-message" aria-live="polite"></span></p>
+              <button class="checks-replay" type="button" hidden>Replay</button>
+            </div>
+          </div>
+
+          <div class="principles">
+            <div data-reveal="up" style="--reveal-delay:0ms"><span>01</span><p>A bug fix ships with the check that would have caught it.</p></div>
+            <div data-reveal="up" style="--reveal-delay:70ms"><span>02</span><p>Tradeoffs are explicit: every architecture decision is tied to a product need and the cost of maintaining it.</p></div>
+            <div data-reveal="up" style="--reveal-delay:140ms"><span>03</span><p>Progress is visible before anyone asks, even when there is nothing to click on yet.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================= CONTACT -->
+    <section class="contact wrap" id="contact" aria-labelledby="contact-title">
+      <p class="eyebrow">05 / Let’s connect</p>
+      <div class="contact-grid">
+        <h2 id="contact-title" data-reveal="up">Your next<br>engineering<br><span>conversation.</span></h2>
+        <div class="contact-info" data-reveal="side">
+          <p>Looking for someone who can connect product thinking with hands-on engineering? I work remotely, as a contractor or an employee. Let’s talk about your team.</p>
+          <a class="email-link" href="mailto:13.eremeev.sv@gmail.com">13.eremeev.sv@gmail.com <span aria-hidden="true">↗</span></a>
+          <div class="social-links">
+            <a href="https://www.linkedin.com/in/sergey-eremeev-831a44a6/" target="_blank" rel="noopener">LinkedIn ↗</a>
+            <a href="https://github.com/sergeyeremeev" target="_blank" rel="noopener">GitHub ↗</a>
+            <a href="https://www.toptal.com/developers/resume/sergey-eremeev" target="_blank" rel="noopener">Toptal ↗</a>
+            <a href="Sergey-Eremeev-Resume.pdf" download>Résumé (PDF) ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <dialog class="experience-dialog" id="experience-dialog" aria-labelledby="detail-title">
+    <div class="dialog-toolbar"><span class="eyebrow">Work / In detail</span><button class="dialog-close" type="button" aria-label="Close" autofocus><span aria-hidden="true">×</span></button></div>
+    <div class="dialog-body"><header class="dialog-heading"><h2 id="detail-title"></h2><p id="detail-role"></p><p id="detail-date"></p></header><div id="detail-content"></div></div>
+  </dialog>
+
+  <footer class="site-footer wrap">
+    <span>© 2026 Sergey Eremeev</span>
+    <span>Last updated September 2026</span>
+    <a href="#main">Back to top ↑</a>
+  </footer>
+</body>
+</html>

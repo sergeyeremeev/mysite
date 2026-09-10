@@ -1,0 +1,8 @@
+# Public resume and case studies may be crawled.
+User-agent: *
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+Sitemap: https://sergeyeremeev.com/sitemap.xml
