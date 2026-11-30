@@ -3,6 +3,7 @@
    Everything here is progressive: remove this file and the page still works. */
 (function () {
   'use strict';
+  var inRussian = document.documentElement.lang === 'ru';
   var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 
   // CSS owns the motion; one observer only marks content as it enters view.
@@ -110,7 +111,9 @@
     var barsById = {};
     items.forEach(function (it) {
       var bx = x(it.start), bw = Math.max(x(it.end + 1) - bx, 6), by = top + it.lane * (barH + gap);
-      var description = it.label + ', ' + it.date + (it.approximate ? ', approximate' : '') + '. Go to entry.';
+      var approximate = inRussian ? ', приблизительно' : ', approximate';
+      var action = inRussian ? '. Перейти к описанию.' : '. Go to entry.';
+      var description = it.label + ', ' + it.date + (it.approximate ? approximate : '') + action;
       var g = mk('a', {
         'class': 'tl-bar tl-' + it.kind,
         href: '#' + it.id, tabindex: 0,
@@ -264,6 +267,24 @@
     var change = root.querySelector('.checks-change');
     var msg = root.querySelector('.checks-message');
     var replay = root.querySelector('.checks-replay');
+    var initialChange = change.textContent;
+    var checkStatus = inRussian ? {
+      shipped: 'Выпущено',
+      fixed: 'сбой в сценарии Playwright исправлен.',
+      failed: 'Сценарий Playwright завершился ошибкой',
+      sentBack: 'агент получил задачу на исправление.',
+      fixing: 'Агент исправляет ошибку',
+      retry: 'проверки повторяются с места сбоя.',
+      passed: 'все шесть проверок прошли, одна со второй попытки.'
+    } : {
+      shipped: 'Shipped',
+      fixed: 'after one Playwright failure was sent back and fixed.',
+      failed: 'Playwright flow failed',
+      sentBack: 'sent back to the agent.',
+      fixing: 'Agent fixes the change',
+      retry: 'checks run again from the failure.',
+      passed: 'six checks green, one of them the second time.'
+    };
     var timers = [];
     var STEP = 520;
 
@@ -271,7 +292,7 @@
       timers.forEach(clearTimeout); timers = [];
       steps.forEach(function (s) { s.className = 'check'; });
       root.dataset.state = 'idle';
-      change.textContent = 'Agent proposes a change';
+      change.textContent = initialChange;
       msg.textContent = '';
     }
     function at(t, fn) { timers.push(setTimeout(fn, t)); }
@@ -284,8 +305,8 @@
       if (reduceMotion.matches) {
         steps.forEach(function (s) { s.classList.add('is-pass'); });
         steps[3].classList.add('was-fixed');
-        change.textContent = 'Shipped';
-        msg.textContent = 'after one Playwright failure was sent back and fixed.';
+        change.textContent = checkStatus.shipped;
+        msg.textContent = checkStatus.fixed;
         root.dataset.state = 'done';
         replay.hidden = true;
         return;
@@ -299,15 +320,15 @@
       at(t, function () { run(3); }); t += STEP + 200;
       at(t, function () {
         steps[3].classList.remove('is-running'); steps[3].classList.add('is-fail');
-        change.textContent = 'Playwright flow failed';
-        msg.textContent = 'sent back to the agent.';
+        change.textContent = checkStatus.failed;
+        msg.textContent = checkStatus.sentBack;
         root.dataset.state = 'failed';
       });
       t += 1400;
       at(t, function () {
         steps[3].classList.remove('is-fail'); steps[3].classList.add('was-fixed');
-        change.textContent = 'Agent fixes the change';
-        msg.textContent = 'checks run again from the failure.';
+        change.textContent = checkStatus.fixing;
+        msg.textContent = checkStatus.retry;
         root.dataset.state = 'running';
       });
       t += 700;
@@ -317,8 +338,8 @@
       });
       t += 250;
       at(t, function () {
-        change.textContent = 'Shipped';
-        msg.textContent = 'six checks green, one of them the second time.';
+        change.textContent = checkStatus.shipped;
+        msg.textContent = checkStatus.passed;
         root.dataset.state = 'done';
         replay.hidden = false;
       });
