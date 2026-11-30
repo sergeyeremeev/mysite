@@ -270,12 +270,12 @@
     var initialChange = change.textContent;
     var checkStatus = inRussian ? {
       shipped: 'Выпущено',
-      fixed: 'сбой в сценарии Playwright исправлен.',
-      failed: 'Сценарий Playwright завершился ошибкой',
-      sentBack: 'агент получил задачу на исправление.',
+      fixed: 'ошибка в сценарии Playwright исправлена.',
+      failed: 'Проверка в Playwright выявила ошибку',
+      sentBack: 'результат проверки передан агенту.',
       fixing: 'Агент исправляет ошибку',
-      retry: 'проверки повторяются с места сбоя.',
-      passed: 'все шесть проверок прошли, одна со второй попытки.'
+      retry: 'повторяем проверки с того сценария, где возникла ошибка.',
+      passed: 'все шесть проверок прошли успешно, одна из них со второй попытки.'
     } : {
       shipped: 'Shipped',
       fixed: 'after one Playwright failure was sent back and fixed.',
